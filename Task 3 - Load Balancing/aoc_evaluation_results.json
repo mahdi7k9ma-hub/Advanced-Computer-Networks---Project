@@ -1,0 +1,158 @@
+[
+  {
+    "dataset": "nsl",
+    "seed": 5009,
+    "completed_online_batches": 51,
+    "test_samples": 22544,
+    "encoder": {
+      "metrics": {
+        "accuracy": 0.8470546486870121,
+        "precision": 0.7975775255247638,
+        "recall": 0.9800514299072703,
+        "f1": 0.8794489895811481
+      },
+      "confusion_matrix": [
+        [
+          6519,
+          3192
+        ],
+        [
+          256,
+          12577
+        ]
+      ]
+    },
+    "decoder": {
+      "metrics": {
+        "accuracy": 0.869056068133428,
+        "precision": 0.8329402250825527,
+        "recall": 0.963141899789605,
+        "f1": 0.8933217692974849
+      },
+      "confusion_matrix": [
+        [
+          7232,
+          2479
+        ],
+        [
+          473,
+          12360
+        ]
+      ]
+    },
+    "final": {
+      "metrics": {
+        "accuracy": 0.8691891412349184,
+        "precision": 0.8328842785935605,
+        "recall": 0.9635315202992285,
+        "f1": 0.8934571335669641
+      },
+      "confusion_matrix": [
+        [
+          7230,
+          2481
+        ],
+        [
+          468,
+          12365
+        ]
+      ]
+    },
+    "colab_final_percent": {
+      "accuracy": 86.91891412349185,
+      "precision": 83.28842785935605,
+      "recall": 96.35315202992285,
+      "f1": 89.34571335669641
+    },
+    "paper_table_i_percent": {
+      "accuracy": 88.9,
+      "precision": 85.99,
+      "recall": 96.21,
+      "f1": 90.81
+    },
+    "local_minus_paper_percentage_points": {
+      "accuracy": -1.9810858765081605,
+      "precision": -2.701572140643947,
+      "recall": 0.14315202992285947,
+      "f1": -1.4642866433035948
+    }
+  },
+  {
+    "dataset": "unsw",
+    "seed": 5009,
+    "completed_online_batches": 51,
+    "test_samples": 82332,
+    "encoder": {
+      "metrics": {
+        "accuracy": 0.8938687266190546,
+        "precision": 0.9104306864064603,
+        "recall": 0.8953278037589341,
+        "f1": 0.9028160868404662
+      },
+      "confusion_matrix": [
+        [
+          33007,
+          3993
+        ],
+        [
+          4745,
+          40587
+        ]
+      ]
+    },
+    "decoder": {
+      "metrics": {
+        "accuracy": 0.8936500995967546,
+        "precision": 0.9157308479199818,
+        "recall": 0.8886217241683579,
+        "f1": 0.9019726383197868
+      },
+      "confusion_matrix": [
+        [
+          33293,
+          3707
+        ],
+        [
+          5049,
+          40283
+        ]
+      ]
+    },
+    "final": {
+      "metrics": {
+        "accuracy": 0.8940752076956712,
+        "precision": 0.9130395541415646,
+        "recall": 0.8926365481337687,
+        "f1": 0.9027227805601722
+      },
+      "confusion_matrix": [
+        [
+          33146,
+          3854
+        ],
+        [
+          4867,
+          40465
+        ]
+      ]
+    },
+    "colab_final_percent": {
+      "accuracy": 89.40752076956711,
+      "precision": 91.30395541415646,
+      "recall": 89.26365481337687,
+      "f1": 90.27227805601721
+    },
+    "paper_table_i_percent": {
+      "accuracy": 89.19,
+      "precision": 90.65,
+      "recall": 89.7,
+      "f1": 90.14
+    },
+    "local_minus_paper_percentage_points": {
+      "accuracy": 0.2175207695671162,
+      "precision": 0.6539554141564565,
+      "recall": -0.4363451866231287,
+      "f1": 0.13227805601721343
+    }
+  }
+]

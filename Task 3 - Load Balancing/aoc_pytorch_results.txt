@@ -1,0 +1,26 @@
+NSL | seed 5009 | 22,544 test samples
+/home/mahdi/Desktop/net_proj/AOC-IDS/utils.py:157: RuntimeWarning: invalid value encountered in log
+  return -np.sum(np.log(0.5 * pdf1 + 0.5 * pdf2))
+Confusion matrix
+[[ 7230  2481]
+ [  468 12365]]
+Accuracy  0.8691891412349184
+Precision  0.8328842785935605
+Recall  0.9635315202992285
+F1 score  0.8934571335669641
+encoder minus Colab in percentage points (accuracy, precision, recall, F1): +0.000000, +0.000000, +0.000000, +0.000000
+decoder minus Colab in percentage points (accuracy, precision, recall, F1): +0.000000, +0.000000, +0.000000, +0.000000
+final minus Colab in percentage points (accuracy, precision, recall, F1): +0.000000, +0.000000, +0.000000, +0.000000
+UNSW | seed 5009 | 82,332 test samples
+/home/mahdi/Desktop/net_proj/AOC-IDS/utils.py:157: RuntimeWarning: divide by zero encountered in log
+  return -np.sum(np.log(0.5 * pdf1 + 0.5 * pdf2))
+Confusion matrix
+[[33151  3849]
+ [ 4868 40464]]
+Accuracy  0.8941237914784045
+Precision  0.9131406133640241
+Recall  0.8926144886614312
+F1 score  0.902760890177924
+encoder minus Colab in percentage points (accuracy, precision, recall, F1): +0.009717, +0.021869, -0.006618, +0.007386
+decoder minus Colab in percentage points (accuracy, precision, recall, F1): +0.000000, +0.000000, +0.000000, +0.000000
+final minus Colab in percentage points (accuracy, precision, recall, F1): +0.004858, +0.010106, -0.002206, +0.003811

@@ -1,0 +1,189 @@
+{
+  "generator_seed": 2026,
+  "checkpoint_seed": 5009,
+  "packets": 9070,
+  "flows": 2400,
+  "positive_flows": 120,
+  "labels": {
+    "0": "synthetic reference traffic",
+    "1": "synthetic short unanswered UDP burst"
+  },
+  "feature_extraction": "Approximate UDP flow and recent-flow features in repository UNSW column order. Unavailable fields are zero-filled. Each shard has its own recent-flow history.",
+  "scaling": "The same scaler fitted to the repository UNSW test features is used for every case.",
+  "aggregation": "One packet-weighted vote per original flow. Ties favor the positive label.",
+  "confusion_matrix_order": [
+    [
+      "true negative",
+      "false positive"
+    ],
+    [
+      "false negative",
+      "true positive"
+    ]
+  ],
+  "cases": {
+    "full": {
+      "packets_per_shard": [
+        9070
+      ],
+      "reconstructed_rows": 2400,
+      "fragmented_original_flows": 0,
+      "vote_ties": 0,
+      "correct_flows": 2265,
+      "accuracy_percent": 94.375,
+      "confusion_matrix": [
+        [
+          2247,
+          33
+        ],
+        [
+          102,
+          18
+        ]
+      ]
+    },
+    "time_2": {
+      "packets_per_shard": [
+        4535,
+        4535
+      ],
+      "reconstructed_rows": 2405,
+      "fragmented_original_flows": 5,
+      "vote_ties": 1,
+      "correct_flows": 2258,
+      "accuracy_percent": 94.08333333333333,
+      "confusion_matrix": [
+        [
+          2238,
+          42
+        ],
+        [
+          100,
+          20
+        ]
+      ],
+      "changed_flow_predictions": 11,
+      "accuracy_change_percentage_points": -0.2916666666666714
+    },
+    "time_4": {
+      "packets_per_shard": [
+        2268,
+        2267,
+        2268,
+        2267
+      ],
+      "reconstructed_rows": 2415,
+      "fragmented_original_flows": 15,
+      "vote_ties": 1,
+      "correct_flows": 2246,
+      "accuracy_percent": 93.58333333333333,
+      "confusion_matrix": [
+        [
+          2224,
+          56
+        ],
+        [
+          98,
+          22
+        ]
+      ],
+      "changed_flow_predictions": 27,
+      "accuracy_change_percentage_points": -0.7916666666666714
+    },
+    "round_robin_2": {
+      "packets_per_shard": [
+        4535,
+        4535
+      ],
+      "reconstructed_rows": 4483,
+      "fragmented_original_flows": 2083,
+      "vote_ties": 61,
+      "correct_flows": 2249,
+      "accuracy_percent": 93.70833333333333,
+      "confusion_matrix": [
+        [
+          2202,
+          78
+        ],
+        [
+          73,
+          47
+        ]
+      ],
+      "changed_flow_predictions": 86,
+      "accuracy_change_percentage_points": -0.6666666666666714
+    },
+    "round_robin_4": {
+      "packets_per_shard": [
+        2268,
+        2268,
+        2267,
+        2267
+      ],
+      "reconstructed_rows": 6783,
+      "fragmented_original_flows": 2360,
+      "vote_ties": 129,
+      "correct_flows": 2189,
+      "accuracy_percent": 91.20833333333333,
+      "confusion_matrix": [
+        [
+          2128,
+          152
+        ],
+        [
+          59,
+          61
+        ]
+      ],
+      "changed_flow_predictions": 182,
+      "accuracy_change_percentage_points": -3.1666666666666714
+    },
+    "round_robin_4_reassembled": {
+      "packets_per_shard": [
+        9070
+      ],
+      "reconstructed_rows": 2400,
+      "fragmented_original_flows": 0,
+      "vote_ties": 0,
+      "correct_flows": 2265,
+      "accuracy_percent": 94.375,
+      "confusion_matrix": [
+        [
+          2247,
+          33
+        ],
+        [
+          102,
+          18
+        ]
+      ],
+      "changed_flow_predictions": 0,
+      "accuracy_change_percentage_points": 0.0
+    },
+    "flow_4": {
+      "packets_per_shard": [
+        2299,
+        2255,
+        2265,
+        2251
+      ],
+      "reconstructed_rows": 2400,
+      "fragmented_original_flows": 0,
+      "vote_ties": 0,
+      "correct_flows": 2236,
+      "accuracy_percent": 93.16666666666667,
+      "confusion_matrix": [
+        [
+          2211,
+          69
+        ],
+        [
+          95,
+          25
+        ]
+      ],
+      "changed_flow_predictions": 91,
+      "accuracy_change_percentage_points": -1.2083333333333286
+    }
+  }
+}
