@@ -1,0 +1,38 @@
+模型训练结束
+xxxxxxxxxxxxxxxxxxxxxxx  Start xxxxxxxxxxxxxxxxxxxxx
+--------------------------------------------------
+Temperature:0.07
+Mask number:3
+Accuracy:0.8584989354151881
+Precision:0.8681456087609511
+Recall:0.8701281098901881
+f1 score:0.8584786358103844
+              precision    recall  f1-score   support
+
+           0       0.77      0.96      0.86      9889
+           1       0.97      0.78      0.86     12655
+
+    accuracy                           0.86     22544
+   macro avg       0.87      0.87      0.86     22544
+weighted avg       0.88      0.86      0.86     22544
+
+--------------------------------------------------
+xxxxxxxxxxxxxxxxxxxxxxx  end xxxxxxxxxxxxxxxxxxxxx
+
+Figure(640x480)
+测试集准确率为:0.9286647161816118
+测试集精确率为:0.9159264221023642
+测试集recall为:0.9211951533391112
+测试集f1为:0.9184804997210143
+              precision    recall  f1-score   support
+
+           0       0.88      0.90      0.89     56000
+           1       0.95      0.94      0.95    119341
+
+    accuracy                           0.93    175341
+   macro avg       0.92      0.92      0.92    175341
+weighted avg       0.93      0.93      0.93    175341
+
+fpr score:0.09948214285714285
+
+

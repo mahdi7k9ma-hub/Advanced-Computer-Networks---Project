@@ -1,0 +1,19 @@
+xxxxxxxxxxxxxxxxxxxxxxx  Start xxxxxxxxxxxxxxxxxxxxx
+--------------------------------------------------
+Temperature:0.07
+Mask number:3
+Accuracy:0.8584989354151881
+Precision:0.8681456087609511
+Recall:0.8701281098901881
+f1 score:0.8584786358103844
+              precision    recall  f1-score   support
+
+           0       0.77      0.96      0.86      9889
+           1       0.97      0.78      0.86     12655
+
+    accuracy                           0.86     22544
+   macro avg       0.87      0.87      0.86     22544
+weighted avg       0.88      0.86      0.86     22544
+
+--------------------------------------------------
+xxxxxxxxxxxxxxxxxxxxxxx  end xxxxxxxxxxxxxxxxxxxxx

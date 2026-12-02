@@ -1,0 +1,14 @@
+{
+  "method": "CIDS",
+  "datasets": [
+    "nsl",
+    "unsw"
+  ],
+  "commit": "775735128ffedbf3d5f9ee61960a8073814de1ca",
+  "settings": {
+    "nsl_temperature": 0.07,
+    "nsl_mask_K": 3
+  },
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}
