@@ -1,0 +1,10 @@
+{
+  "run_id": "3e26246d540c",
+  "seed": 920252,
+  "per_case": 16,
+  "first_port": 44500,
+  "checkpoint": "seed_5009_latest.pt",
+  "model_setup_ms": 12511,
+  "start_ms": 1798146384758,
+  "client_id": "C.dcc9af690638c05f"
+}

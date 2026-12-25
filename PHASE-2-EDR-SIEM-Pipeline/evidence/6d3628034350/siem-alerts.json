@@ -1,0 +1,818 @@
+[
+  {
+    "id": "dYvfqaIBwlLguSuEpOgG",
+    "version": 3,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:05:35.573450283_b0d3ee3b-fd7a-4e57-b28b-658065c0e754",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146335619,
+    "last_notification_time": 1798146335619,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44301"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146329164",
+          "value": 1798146329164.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146329165",
+          "value": 1798146329165.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44301"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "dovfqaIBwlLguSuEpOgG",
+    "version": 3,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:05:35.573450283_b0d3ee3b-fd7a-4e57-b28b-658065c0e754",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146335619,
+    "last_notification_time": 1798146335619,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44303"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146330333",
+          "value": 1798146330333.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146330334",
+          "value": 1798146330334.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44303"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "fovgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44309"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146333861",
+          "value": 1798146333861.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146333862",
+          "value": 1798146333862.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44309"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "f4vgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44310"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146334450",
+          "value": 1798146334450.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146334450",
+          "value": 1798146334450.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44310"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "gIvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44311"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146335033",
+          "value": 1798146335033.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146335034",
+          "value": 1798146335034.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44311"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "gYvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44312"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146335614",
+          "value": 1798146335614.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146335615",
+          "value": 1798146335615.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44312"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "govgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44318"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146339132",
+          "value": 1798146339132.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146339133",
+          "value": 1798146339133.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44318"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "g4vgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44320"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146340295",
+          "value": 1798146340295.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146340295",
+          "value": 1798146340295.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44320"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "hIvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44321"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146340876",
+          "value": 1798146340876.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146340877",
+          "value": 1798146340877.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44321"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "hYvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44325"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146343226",
+          "value": 1798146343226.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146343227",
+          "value": 1798146343227.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44325"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "hovgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44327"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146344402",
+          "value": 1798146344402.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146344403",
+          "value": 1798146344403.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44327"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "h4vgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44328"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146344984",
+          "value": 1798146344984.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146344985",
+          "value": 1798146344985.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44328"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "iIvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44331"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146346747",
+          "value": 1798146346747.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146346748",
+          "value": 1798146346748.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44331"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "iYvgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44354"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146360260",
+          "value": 1798146360260.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146360260",
+          "value": 1798146360260.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44354"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "iovgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44357"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146362015",
+          "value": 1798146362015.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146362015",
+          "value": 1798146362015.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44357"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "i4vgqaIBwlLguSuEkOgM",
+    "version": 2,
+    "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+    "workflow_id": "",
+    "workflow_name": "",
+    "associated_alert_ids": [],
+    "schema_version": 5,
+    "monitor_version": 1,
+    "monitor_name": "AOC Phase 2 network and endpoint correlation",
+    "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:06:35.558629171_f9b87c54-9916-46ad-ad43-bf33feaab38f",
+    "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+    "trigger_name": "Network and endpoint detections within 5 seconds",
+    "finding_ids": [],
+    "related_doc_ids": [],
+    "state": "ACTIVE",
+    "error_message": null,
+    "alert_history": [],
+    "severity": "2",
+    "action_execution_results": [],
+    "start_time": 1798146395923,
+    "last_notification_time": 1798146395923,
+    "end_time": null,
+    "acknowledged_time": null,
+    "agg_alert_content": {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "6d3628034350:C.dcc9af690638c05f:44363"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146365524",
+          "value": 1798146365524.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146365524",
+          "value": 1798146365524.0
+        },
+        "key": {
+          "episode": "6d3628034350:C.dcc9af690638c05f:44363"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  }
+]

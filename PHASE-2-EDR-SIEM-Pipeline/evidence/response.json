@@ -1,0 +1,71 @@
+{
+  "alert_id": "dYvfqaIBwlLguSuEpOgG",
+  "client_id": "C.dcc9af690638c05f",
+  "requested_ms": 1798146543802,
+  "isolate_flow": "F.DCMOJS02GNONQ",
+  "blocked_ms": 1798146547591,
+  "release_requested_ms": 1798146580250,
+  "release_flow": "F.DCMOK572HOGNM",
+  "restored_ms": 1798146584828,
+  "table_removed": true,
+  "release_results": [
+    {
+      "Time": "2026-12-24T21:09:40Z",
+      "Result": "aoc_phase2_response table removed."
+    }
+  ],
+  "isolate_results": [
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "aoc_phase2_response table removed."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add table inet aoc_phase2_response]: , Returned 0 aoc_phase2_response added."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add chain inet aoc_phase2_response inbound_chain { type filter hook input priority 0; policy drop; }]: , Returned 0 Added inbound_chain to aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response inbound_chain ip saddr 192.168.122.1 tcp sport { 8000 } ct state established accept]: , Returned 0 Added tcp rule to inbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response inbound_chain udp sport domain ct state established accept]: , Returned 0 Added udp rule to inbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response inbound_chain ip daddr 127.0.0.53 accept]: , Returned 0 Added localhost rule to inbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add chain inet aoc_phase2_response outbound_chain { type filter hook output priority 0; policy drop; }]: , Returned 0 Added outbound_chain to aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response outbound_chain ip daddr 192.168.122.1 tcp dport { 8000 } ct state established,new accept]: , Returned 0 Added tcp rule to inbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response outbound_chain tcp dport { 53 } ct state new,established accept]: , Returned 0 Added tcp rule to outbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response outbound_chain udp dport { 53,67,68 } ct state new,established accept]: , Returned 0 Added udp rule to outbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add rule inet aoc_phase2_response outbound_chain ip saddr 127.0.0.53 accept]: , Returned 0 Added localhost rule to outbound_chain in aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "Running [/usr/sbin/nft add chain inet aoc_phase2_response forward_chain { type filter hook forward priority 0; policy drop; }]: , Returned 0 Added forward_chain to aoc_phase2_response table."
+    },
+    {
+      "Time": "2026-12-24T21:09:04Z",
+      "Result": "aoc_phase2_response connection test successful."
+    }
+  ]
+}

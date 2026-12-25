@@ -1,0 +1,1858 @@
+[
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44500:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44500",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44500,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146385196,
+    "ingest_ts": 1798146386013,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.012282
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44501:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44501",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44501,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146385791,
+    "ingest_ts": 1798146387040,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.005192
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44502:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44502",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44502,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146386380,
+    "ingest_ts": 1798146387118,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000772
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44500:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44500",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44500,
+    "sensor": "velociraptor",
+    "event_ts": 1798146385195,
+    "ingest_ts": 1798146387480,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44500.flag",
+      "endpoint_observed_unix": 1798146385
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44501:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44501",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44501,
+    "sensor": "velociraptor",
+    "event_ts": 1798146385791,
+    "ingest_ts": 1798146387669,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44501.flag",
+      "endpoint_observed_unix": 1798146386
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44502:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44502",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44502,
+    "sensor": "velociraptor",
+    "event_ts": 1798146386380,
+    "ingest_ts": 1798146387728,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44502.flag",
+      "endpoint_observed_unix": 1798146386
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44503:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44503",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44503,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146386962,
+    "ingest_ts": 1798146388058,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.00689
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44504:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44504",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44504,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146387553,
+    "ingest_ts": 1798146388123,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.008757
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44505:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44505",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44505,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146388144,
+    "ingest_ts": 1798146389082,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000442
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44506:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44506",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44506,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146388726,
+    "ingest_ts": 1798146389158,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000447
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44503:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44503",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44503,
+    "sensor": "velociraptor",
+    "event_ts": 1798146386962,
+    "ingest_ts": 1798146389384,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44503.flag",
+      "endpoint_observed_unix": 1798146387
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44504:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44504",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44504,
+    "sensor": "velociraptor",
+    "event_ts": 1798146387553,
+    "ingest_ts": 1798146389418,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44504.flag",
+      "endpoint_observed_unix": 1798146387
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44507:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44507",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44507,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146389307,
+    "ingest_ts": 1798146390110,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000822
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44508:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44508",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44508,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146389889,
+    "ingest_ts": 1798146391157,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000385
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44509:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44509",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44509,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146390470,
+    "ingest_ts": 1798146391332,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000729
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44506:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44506",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44506,
+    "sensor": "velociraptor",
+    "event_ts": 1798146388725,
+    "ingest_ts": 1798146391901,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44506.flag",
+      "endpoint_observed_unix": 1798146389
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44507:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44507",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44507,
+    "sensor": "velociraptor",
+    "event_ts": 1798146389307,
+    "ingest_ts": 1798146392043,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44507.flag",
+      "endpoint_observed_unix": 1798146389
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44509:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44509",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44509,
+    "sensor": "velociraptor",
+    "event_ts": 1798146390469,
+    "ingest_ts": 1798146392119,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44509.flag",
+      "endpoint_observed_unix": 1798146390
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44510:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44510",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44510,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146391052,
+    "ingest_ts": 1798146392171,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.001355
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44510:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44510",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44510,
+    "sensor": "velociraptor",
+    "event_ts": 1798146391051,
+    "ingest_ts": 1798146392185,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44510.flag",
+      "endpoint_observed_unix": 1798146391
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44511:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44511",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44511,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146391634,
+    "ingest_ts": 1798146392299,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.013466
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44512:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44512",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44512,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146392230,
+    "ingest_ts": 1798146393256,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.009941
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44513:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44513",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44513,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146392826,
+    "ingest_ts": 1798146393399,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.011009
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44514:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44514",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44514,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146393427,
+    "ingest_ts": 1798146394257,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.01715
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44513:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44513",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44513,
+    "sensor": "velociraptor",
+    "event_ts": 1798146392826,
+    "ingest_ts": 1798146395179,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44513.flag",
+      "endpoint_observed_unix": 1798146393
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44515:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44515",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44515,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146394045,
+    "ingest_ts": 1798146395273,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002862
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44515:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44515",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44515,
+    "sensor": "velociraptor",
+    "event_ts": 1798146394044,
+    "ingest_ts": 1798146395282,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44515.flag",
+      "endpoint_observed_unix": 1798146394
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44516:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44516",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44516,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146394629,
+    "ingest_ts": 1798146395451,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.022437
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44519:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44519",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44519,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146396412,
+    "ingest_ts": 1798146397311,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.014388
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44517:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44517",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44517,
+    "sensor": "velociraptor",
+    "event_ts": 1798146395235,
+    "ingest_ts": 1798146397490,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44517.flag",
+      "endpoint_observed_unix": 1798146395
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44519:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44519",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44519,
+    "sensor": "velociraptor",
+    "event_ts": 1798146396411,
+    "ingest_ts": 1798146397557,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44519.flag",
+      "endpoint_observed_unix": 1798146396
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44517:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44517",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44517,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146395236,
+    "ingest_ts": 1798146396272,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.004417
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44518:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44518",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44518,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146395822,
+    "ingest_ts": 1798146396432,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002195
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44520:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44520",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44520,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146397014,
+    "ingest_ts": 1798146398306,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000309
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44521:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44521",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44521,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146397594,
+    "ingest_ts": 1798146398501,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 5,
+      "outbound_packets": 5,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.005232
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44522:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44522",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44522,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146398182,
+    "ingest_ts": 1798146399354,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.001433
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44523:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44523",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44523,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146398766,
+    "ingest_ts": 1798146399508,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.009146
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44524:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44524",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44524,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146399359,
+    "ingest_ts": 1798146400369,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.018771
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44525:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44525",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44525,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146399961,
+    "ingest_ts": 1798146400497,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.009854
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44527:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44527",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44527,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146401151,
+    "ingest_ts": 1798146402550,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002166
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44528:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44528",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44528,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146401735,
+    "ingest_ts": 1798146402858,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.027634
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44526:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44526",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44526,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146400559,
+    "ingest_ts": 1798146401434,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.003813
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44529:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44529",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44529,
+    "sensor": "velociraptor",
+    "event_ts": 1798146402347,
+    "ingest_ts": 1798146406459,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44529.flag",
+      "endpoint_observed_unix": 1798146403
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44534:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44534",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44534,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146405337,
+    "ingest_ts": 1798146406511,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.013507
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44530:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44530",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44530,
+    "sensor": "velociraptor",
+    "event_ts": 1798146402974,
+    "ingest_ts": 1798146406608,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44530.flag",
+      "endpoint_observed_unix": 1798146404
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44535:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44535",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44535,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146405938,
+    "ingest_ts": 1798146406661,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.011614
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44531:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44531",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44531,
+    "sensor": "velociraptor",
+    "event_ts": 1798146403567,
+    "ingest_ts": 1798146406674,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44531.flag",
+      "endpoint_observed_unix": 1798146404
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44535:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44535",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44535,
+    "sensor": "velociraptor",
+    "event_ts": 1798146405937,
+    "ingest_ts": 1798146409615,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44535.flag",
+      "endpoint_observed_unix": 1798146406
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44539:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44539",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44539,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146408340,
+    "ingest_ts": 1798146409615,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002298
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44538:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44538",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44538,
+    "sensor": "velociraptor",
+    "event_ts": 1798146407739,
+    "ingest_ts": 1798146409842,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44538.flag",
+      "endpoint_observed_unix": 1798146408
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44540:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44540",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44540,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146408927,
+    "ingest_ts": 1798146409955,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.014935
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44543:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44543",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44543,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146410708,
+    "ingest_ts": 1798146411623,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.010966
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44544:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44544",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44544,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146411315,
+    "ingest_ts": 1798146411785,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000205
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44539:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44539",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44539,
+    "sensor": "velociraptor",
+    "event_ts": 1798146408339,
+    "ingest_ts": 1798146412521,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44539.flag",
+      "endpoint_observed_unix": 1798146409
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44541:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44541",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44541,
+    "sensor": "velociraptor",
+    "event_ts": 1798146409529,
+    "ingest_ts": 1798146412668,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44541.flag",
+      "endpoint_observed_unix": 1798146410
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44545:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44545",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44545,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146411898,
+    "ingest_ts": 1798146412718,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.020771
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44543:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44543",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44543,
+    "sensor": "velociraptor",
+    "event_ts": 1798146410707,
+    "ingest_ts": 1798146412831,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44543.flag",
+      "endpoint_observed_unix": 1798146411
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44529:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44529",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44529,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146402353,
+    "ingest_ts": 1798146403511,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.043768
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44530:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44530",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44530,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146402982,
+    "ingest_ts": 1798146403719,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.004669
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44531:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44531",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44531,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146403568,
+    "ingest_ts": 1798146404460,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.008456
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44532:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44532",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44532,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146404160,
+    "ingest_ts": 1798146404616,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000567
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44536:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44536",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44536,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146406536,
+    "ingest_ts": 1798146407589,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.001573
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44537:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44537",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44537,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146407127,
+    "ingest_ts": 1798146407749,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.018942
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44541:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44541",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44541,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146409529,
+    "ingest_ts": 1798146410645,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 5,
+      "outbound_packets": 5,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.01053
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44542:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44542",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44542,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146410125,
+    "ingest_ts": 1798146410827,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.001253
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44533:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44533",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44533,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146404741,
+    "ingest_ts": 1798146405528,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.011969
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44538:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44538",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44538,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146407739,
+    "ingest_ts": 1798146408583,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.013383
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44549:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44549",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44549,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146414316,
+    "ingest_ts": 1798146414853,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 5,
+      "outbound_packets": 5,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.018672
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44546:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44546",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44546,
+    "sensor": "velociraptor",
+    "event_ts": 1798146412503,
+    "ingest_ts": 1798146415559,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44546.flag",
+      "endpoint_observed_unix": 1798146413
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44548:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44548",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44548,
+    "sensor": "velociraptor",
+    "event_ts": 1798146413719,
+    "ingest_ts": 1798146415612,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44548.flag",
+      "endpoint_observed_unix": 1798146414
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44549:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44549",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44549,
+    "sensor": "velociraptor",
+    "event_ts": 1798146414315,
+    "ingest_ts": 1798146415663,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44549.flag",
+      "endpoint_observed_unix": 1798146414
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44550:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44550",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44550,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146414917,
+    "ingest_ts": 1798146415756,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002777
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44550:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44550",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44550,
+    "sensor": "velociraptor",
+    "event_ts": 1798146414917,
+    "ingest_ts": 1798146417946,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44550.flag",
+      "endpoint_observed_unix": 1798146415
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44554:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44554",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44554,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146417291,
+    "ingest_ts": 1798146418044,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.002194
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44555:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44555",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44555,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146417874,
+    "ingest_ts": 1798146418789,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000205
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44556:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44556",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44556,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146418455,
+    "ingest_ts": 1798146418895,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.007534
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44561:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44561",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44561,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146421383,
+    "ingest_ts": 1798146422025,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.006329
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44559:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44559",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44559,
+    "sensor": "velociraptor",
+    "event_ts": 1798146420211,
+    "ingest_ts": 1798146422092,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44559.flag",
+      "endpoint_observed_unix": 1798146420
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44562:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44562",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44562,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146421973,
+    "ingest_ts": 1798146422897,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000692
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44546:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44546",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44546,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146412504,
+    "ingest_ts": 1798146413694,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000989
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44547:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44547",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44547,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146413092,
+    "ingest_ts": 1798146413875,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.03649
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44548:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44548",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44548,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146413719,
+    "ingest_ts": 1798146414736,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 4,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.010948
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44553:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44553",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44553,
+    "sensor": "velociraptor",
+    "event_ts": 1798146416689,
+    "ingest_ts": 1798146419827,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44553.flag",
+      "endpoint_observed_unix": 1798146417
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44556:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44556",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44556,
+    "sensor": "velociraptor",
+    "event_ts": 1798146418455,
+    "ingest_ts": 1798146419888,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44556.flag",
+      "endpoint_observed_unix": 1798146418
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44557:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44557",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44557,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146419046,
+    "ingest_ts": 1798146419858,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000782
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44551:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44551",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44551,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146415507,
+    "ingest_ts": 1798146416785,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.001715
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44552:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44552",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44552,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146416090,
+    "ingest_ts": 1798146416895,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.008977
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44558:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44558",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44558,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146419630,
+    "ingest_ts": 1798146420827,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 3,
+      "outbound_packets": 3,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000487
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44559:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44559",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44559,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146420211,
+    "ingest_ts": 1798146420880,
+    "detect": 1,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 2,
+      "outbound_packets": 2,
+      "inbound_packets": 0,
+      "src_ttl": 254,
+      "duration_s": 0.000187
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44553:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44553",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44553,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146416689,
+    "ingest_ts": 1798146417771,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.012653
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44560:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44560",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44560,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146420793,
+    "ingest_ts": 1798146421886,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.006446
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44563:aoc_ids",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44563",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44563,
+    "sensor": "aoc_ids",
+    "event_ts": 1798146422555,
+    "ingest_ts": 1798146423115,
+    "detect": 0,
+    "details": {
+      "source_ip": "10.0.2.15",
+      "destination_ip": "192.168.122.1",
+      "destination_port": 9000,
+      "packet_count": 4,
+      "outbound_packets": 2,
+      "inbound_packets": 2,
+      "src_ttl": 31,
+      "duration_s": 0.011263
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44560:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44560",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44560,
+    "sensor": "velociraptor",
+    "event_ts": 1798146420792,
+    "ingest_ts": 1798146424441,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44560.flag",
+      "endpoint_observed_unix": 1798146421
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44561:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44561",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44561,
+    "sensor": "velociraptor",
+    "event_ts": 1798146421382,
+    "ingest_ts": 1798146424526,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44561.flag",
+      "endpoint_observed_unix": 1798146421
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44562:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44562",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44562,
+    "sensor": "velociraptor",
+    "event_ts": 1798146421973,
+    "ingest_ts": 1798146424602,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44562.flag",
+      "endpoint_observed_unix": 1798146422
+    }
+  },
+  {
+    "event_id": "3e26246d540c:C.dcc9af690638c05f:44563:velociraptor",
+    "correlation_key": "3e26246d540c:C.dcc9af690638c05f:44563",
+    "run_id": "3e26246d540c",
+    "endpoint_id": "C.dcc9af690638c05f",
+    "source_port": 44563,
+    "sensor": "velociraptor",
+    "event_ts": 1798146422554,
+    "ingest_ts": 1798146424813,
+    "detect": 1,
+    "details": {
+      "artifact": "Custom.AOC.EndpointMarker",
+      "filename": "3e26246d540c-44563.flag",
+      "endpoint_observed_unix": 1798146422
+    }
+  }
+]

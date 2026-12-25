@@ -1,0 +1,10 @@
+nodes:
+  indexer:
+    - name: wazuh.indexer
+      dns: wazuh.indexer
+  manager:
+    - name: wazuh.manager
+      dns: wazuh.manager
+  dashboard:
+    - name: wazuh.dashboard
+      dns: wazuh.dashboard

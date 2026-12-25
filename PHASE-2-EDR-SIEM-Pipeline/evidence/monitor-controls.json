@@ -1,0 +1,91 @@
+{
+  "run_id": "control-653c9dfa",
+  "written_documents": 7,
+  "distinct_documents": 6,
+  "expected_correlations": 1,
+  "matched_buckets": [
+    {
+      "parent_bucket_path": "episodes",
+      "bucket_keys": [
+        "control-653c9dfa:C.dcc9af690638c05f:45100"
+      ],
+      "bucket": {
+        "doc_count": 2,
+        "endpoint": {
+          "doc_count": 1
+        },
+        "first_seen": {
+          "value_as_string": "1798146117043",
+          "value": 1798146117043.0
+        },
+        "last_seen": {
+          "value_as_string": "1798146117143",
+          "value": 1798146117143.0
+        },
+        "key": {
+          "episode": "control-653c9dfa:C.dcc9af690638c05f:45100"
+        },
+        "network": {
+          "doc_count": 1
+        }
+      }
+    }
+  ],
+  "negative_controls": [
+    "same key outside the 5 s window",
+    "different flow keys"
+  ],
+  "scheduled_alerts": [
+    {
+      "id": "XovcqaIBwlLguSuE6ugA",
+      "version": 1,
+      "monitor_id": "OIvYqaIBwlLguSuEUOhj",
+      "workflow_id": "",
+      "workflow_name": "",
+      "associated_alert_ids": [],
+      "schema_version": 5,
+      "monitor_version": 1,
+      "monitor_name": "AOC Phase 2 network and endpoint correlation",
+      "execution_id": "OIvYqaIBwlLguSuEUOhj_2026-12-24T21:02:35.802435342_a082fc0b-23c1-4383-b083-a96e857f2b3d",
+      "trigger_id": "N4vYqaIBwlLguSuEUOgq",
+      "trigger_name": "Network and endpoint detections within 5 seconds",
+      "finding_ids": [],
+      "related_doc_ids": [],
+      "state": "ACTIVE",
+      "error_message": null,
+      "alert_history": [],
+      "severity": "2",
+      "action_execution_results": [],
+      "start_time": 1798146157000,
+      "last_notification_time": 1798146157000,
+      "end_time": null,
+      "acknowledged_time": null,
+      "agg_alert_content": {
+        "parent_bucket_path": "episodes",
+        "bucket_keys": [
+          "control-653c9dfa:C.dcc9af690638c05f:45100"
+        ],
+        "bucket": {
+          "doc_count": 2,
+          "endpoint": {
+            "doc_count": 1
+          },
+          "first_seen": {
+            "value_as_string": "1798146117043",
+            "value": 1798146117043.0
+          },
+          "last_seen": {
+            "value_as_string": "1798146117143",
+            "value": 1798146117143.0
+          },
+          "key": {
+            "episode": "control-653c9dfa:C.dcc9af690638c05f:45100"
+          },
+          "network": {
+            "doc_count": 1
+          }
+        }
+      }
+    }
+  ]
+}

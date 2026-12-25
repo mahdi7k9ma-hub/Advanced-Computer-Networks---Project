@@ -1,0 +1,10 @@
+services:
+  wazuh.manager:
+    ports: !override
+      - "127.0.0.1:1517:1517"
+  wazuh.indexer:
+    ports: !override
+      - "127.0.0.1:9200:9200"
+  wazuh.dashboard:
+    ports: !override
+      - "127.0.0.1:8443:443"

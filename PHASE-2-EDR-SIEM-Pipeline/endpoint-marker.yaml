@@ -1,0 +1,14 @@
+name: Custom.AOC.EndpointMarker
+description: Detect creation of an inert marker in the Ubuntu Phase 2 lab directory.
+type: CLIENT_EVENT
+resources:
+  max_batch_wait: 3
+  max_batch_rows: 100
+precondition: SELECT OS FROM info() WHERE OS = "linux"
+sources:
+  - query: |
+      LET candidates = SELECT Name, Mtime
+        FROM glob(globs="/var/tmp/aoc-phase2-markers/*.flag")
+      SELECT Name, Mtime, now() AS ObservedUnix
+      FROM diff(query=candidates, key="Name", period=1)
+      WHERE Diff = "added"
