@@ -1,0 +1,29 @@
+{
+  "method": "TreeSHAP / class 1 forest score",
+  "seconds_in_blocks": 22.500285502001134,
+  "max_abs_residual": 6.005628340888247e-05,
+  "indices": [
+    1,
+    32,
+    59,
+    6,
+    33,
+    38,
+    75,
+    42,
+    60,
+    54
+  ],
+  "features": [
+    "DstPort",
+    "Fwd Header Length",
+    "FWD Init Win Bytes",
+    "Tot Bwd Pkts",
+    "Bwd Header Length",
+    "Packet Length Mean",
+    "Protocol_6",
+    "SYN Flag Cnt",
+    "Bwd Init Win Bytes",
+    "Bwd Bulk Rate Avg"
+  ]
+}

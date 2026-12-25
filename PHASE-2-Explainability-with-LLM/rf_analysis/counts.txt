@@ -1,0 +1,38 @@
+Archive SHA256 bd64cfd24501a6f24e4616f310325733ee27f2e1e2f487726f2604b57a607446
+Top 10 ['DstPort', 'Fwd Header Length', 'FWD Init Win Bytes', 'Tot Bwd Pkts', 'Bwd Header Length', 'Packet Length Mean', 'Protocol_6', 'SYN Flag Cnt', 'Bwd Init Win Bytes', 'Bwd Bulk Rate Avg']
+RF 81 threshold 0.3041907076924517 TP FP FN TN 20347 1622 5228 333557 P R F1 0.9261686922481679 0.7955816226783968 0.8559229345448427
+RF 10 threshold 0.8926622920101914 TP FP FN TN 19985 806 5590 334373 P R F1 0.9612332259150594 0.781427174975562 0.8620540913600483
+81 Test N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 360754 359894 860 0.23839 7 14 7
+81 RF10 alerts N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 20791 20751 40 0.19239 7 14 7
+distinct at prompt precision 20751 imputed cells 4244
+81 RF81 alerts N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 21969 21929 40 0.18207 7 14 7
+distinct at prompt precision 21929 imputed cells 4314
+81 Intersection N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 20766 20726 40 0.19262 7 14 7
+distinct at prompt precision 20726 imputed cells 4244
+81 Union N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 21994 21954 40 0.18187 7 14 7
+distinct at prompt precision 21954 imputed cells 4314
+10 Test N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 360754 146536 214218 59.38063 32 20079 1185
+10 RF10 alerts N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 20791 150 20641 99.27853 6 15511 806
+ size  sum  benign
+ 4656 4208     448
+ 4157 4155       2
+ 3374 3059     315
+ 1731 1730       1
+ 1528 1506      22
+   65   47      18
+distinct at prompt precision 150 imputed cells 0
+10 RF81 alerts N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 21969 1261 20708 94.26009 10 15513 814
+distinct at prompt precision 1261 imputed cells 0
+10 Intersection N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 20766 150 20616 99.27767 6 15486 805
+distinct at prompt precision 150 imputed cells 0
+10 Union N, unique, repeats, repeat %, mixed groups, mixed rows, minority errors: 21994 1261 20733 94.26662 10 15538 815
+distinct at prompt precision 1261 imputed cells 0
+Projection only, without refitting intermediate detectors
+81 unique on test / alert union 359894 21954
+60 unique on test / alert union 359893 21954
+40 unique on test / alert union 317193 14321
+30 unique on test / alert union 317193 14321
+20 unique on test / alert union 285736 7908
+15 unique on test / alert union 285407 7907
+10 unique on test / alert union 146536 1261
+5 unique on test / alert union 29197 549

@@ -1,0 +1,20 @@
+LSPR24   |   Phase 2 evaluation   |   Protocol 1.0
+
+Scope
+The generator was Qwen/Qwen3-4B-Instruct-2507. See audit/run.json for the exact revision and audit/prompt.txt for the two tasks. Six parallel GPT-6 (Codex) reviewers split the cases. The model family identifies the AI judge. No finer build identifier was available. No human expert opinion was collected. The original blank Expert_Opinion column and expert_review.csv remain available for independent review.
+
+
+
+The input for judging LLM_Explanation excluded True_Label, outcome, LLM_Verdict, LLM_Reasoning and identifiers. It contained the prediction, score, threshold, base, feature values, missingness and signed SHAP. The binary decision uses the saved Prediction. A positive contribution increases the attack score. A negative one lowers it. An imputed value is not a measurement. Scores are not necessarily probabilities. Cases were partitioned by index, not randomized between judges. Reviewers used compact evidence views and script-assisted checks. Different interpretations or omitted detail in these views can affect scores. A case was assigned to one reviewer, not six independent voters. No inter-rater reliability or human validation is claimed.
+
+The 4,000 decisions yielded 3,247 distinct cases after matching the complete evidence above and sentence list. Reuse applies only to explanation ratings.  Scores in the summary weight each decision equally, including repetitions.
+
+GPT_6_Codex__Explanation_Correctness
+1 only when all arguments are technically and logically sound, else 0. For example, a port or positive attribution alone cannot establish malicious activity. A correct prediction can have a poor explanation. Even one unsupported leap can fail the entire explanation. This strict score does not measure how many sentences were useful.
+
+GPT_6_Codex__Feature_Consistency
+1 if feature references are consistent in meaning, units and values, including explicit SHAP directions, else 0. Allow ordinary rounding and distinguish a raw feature from its contribution. Technical plausibility and correct copying are separate judgments. numeric_checks.csv records selected discrepancies located by screening feature names followed by a parenthesized number and reviewing the matches. Confirmed mismatches set feature consistency and sentence support to zero. This check is not exhaustive.
+
+GPT_6_Codex__Groundedness
+Sentence support is 2 for direct evidence, 1 for defensible synthesis and 0 for a contradiction or substantive unsupported assertion. Row score = sentences scoring 1 or 2 divided by total sentences. Segmentation uses terminal punctuation followed by whitespace and an uppercase letter, digit, opening quote or parenthesis. The main aggregate averages row fractions. grounded_micro pools sentence counts instead.
+

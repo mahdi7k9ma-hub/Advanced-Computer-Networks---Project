@@ -1,0 +1,29 @@
+{
+  "method": "Native TreeSHAP / raw margin",
+  "seconds_in_blocks": 0.17355842500046492,
+  "max_abs_residual": 6.986534572206438e-06,
+  "indices": [
+    1,
+    43,
+    59,
+    62,
+    5,
+    32,
+    18,
+    42,
+    52,
+    0
+  ],
+  "features": [
+    "DstPort",
+    "RST Flag Cnt",
+    "FWD Init Win Bytes",
+    "Fwd Seg Size Min",
+    "Tot Fwd Pkts",
+    "Fwd Header Length",
+    "Flow IAT Min",
+    "SYN Flag Cnt",
+    "Bwd Bytes/Bulk Avg",
+    "SrcPort"
+  ]
+}

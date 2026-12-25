@@ -1,0 +1,29 @@
+{
+  "method": "Paired permutation / sigmoid",
+  "seconds_in_blocks": 31.914772010999968,
+  "max_abs_residual": 3.8743019104003906e-07,
+  "indices": [
+    59,
+    1,
+    62,
+    76,
+    40,
+    60,
+    13,
+    51,
+    39,
+    52
+  ],
+  "features": [
+    "FWD Init Win Bytes",
+    "DstPort",
+    "Fwd Seg Size Min",
+    "Protocol_17",
+    "Packet Length Variance",
+    "Bwd Init Win Bytes",
+    "Bwd Packet Length Min",
+    "Bwd Segment Size Avg",
+    "Packet Length Std",
+    "Bwd Bytes/Bulk Avg"
+  ]
+}

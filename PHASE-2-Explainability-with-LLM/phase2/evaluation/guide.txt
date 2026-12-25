@@ -1,0 +1,21 @@
+LSPR24 | Direct evidence review | GPT-6 (Codex)
+
+Start with the eight CSVs in datasets/ and LSPR24_GPT6_Direct_Summary.csv. All original fields are preserved. Expert_Opinion is reserved for a human. No human expert opinion was collected. The original README describes the source panel and generation workflow.
+
+What changed
+The previous three GPT scores for LLM_Explanation were retained. See evaluation/explanation_protocol.txt and sentences.csv. This release replaces earlier label-based and profile-based verdict scoring. It neither calculates FP/FN corrections nor grades refusal to decide against a binary truth label.
+
+Independent assessment
+Six parallel GPT-6 (Codex) reviewers and the coordinating GPT-6 (Codex) reviewer directly inspected separate sets of flow observations and wrote an English rationale for every distinct evidence vector. The model family identifies the judge, without a finer build ID. No automated rule assigned a traffic class. The evidence view omitted labels, scores, SHAP, detector decisions, generator text and generator verdicts. The coordinator had access to earlier aggregate results. Earlier traffic decisions were not used as a scoring key. Cases were partitioned by index, so reviewer tendencies and feature sets can be confounded. These are AI judgments, not verified incident classifications.
+
+Each evidence case matches the available feature names and values after treating imputed entries as unknown. Exact matches share the same assessment across rows. The compact ten-feature view included all ten fields. For full models the default review view displayed protocol, ports, duration, directional packet and byte totals, flag counts, initial windows, minimum interarrival time and directional size maxima. Additional fields were available for inspection. Summaries can hide relevant details. Model-specific SHAP explains a decision but was not used as independent evidence of maliciousness.
+
+How to read each row
+GPT_6_Codex__Evidence_Assessment states whether observations favor BENIGN or MALICIOUS behavior, or leave INSUFFICIENT evidence. These are judgments of relative support. Evidence_Reason records the reviewer's reasoning. Interpret references to services and packet sequences as hypotheses from aggregates. Suggested_Check_Automated is an ancillary proposal selected from a checklist by available fields. No external logs were accessed and these checks do not determine the vote.
+
+After the independent assessment, Verdict is CONFIRM when the favored class matches Prediction, REJECT when it contradicts Prediction, and INSUFFICIENT when no class can be favored. Verdict_Agreement is 1 when the generator and reviewer choose the same verdict, otherwise 0. Two INSUFFICIENT votes agree. A difference concerning evidence sufficiency is not a detection error. A reviewer's uncertainty does not automatically make the detector wrong. The comparison scores the three-way vote, not the quality of LLM_Reasoning.
+
+Summary and audit
+Agreement uses all decisions including mutual abstentions. Direct opposition counts CONFIRM versus REJECT in either direction. Agreement when both decisive excludes any abstention. Blank means no denominator. A high conditional agreement can reflect class imbalance or selective abstention. The panel deliberately includes errors and repeated flows and cannot measure field accuracy.
+
+Use variant plus Sample_ID in evaluation/evidence_audit.csv to find evidence_case in judgments.csv and explanation_case in sentences.csv. The three-way matrix is in verdict_matrix.csv. Spot_check.csv contains a secondary GPT reading of 42 selected cases (six drawn from each of seven index ranges). B, M and I stand for benign, malicious and insufficient. Disagreements are retained and do not replace the first vote. This small, same-family check is descriptive only. No human-level reliability is implied.

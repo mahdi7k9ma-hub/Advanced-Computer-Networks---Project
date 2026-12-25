@@ -1,0 +1,463 @@
+{
+  "best": {
+    "trial": 30,
+    "temperature": 0.020997946230130776,
+    "width": [
+      64,
+      16
+    ],
+    "lr": 0.00015206780533213275,
+    "val_ap": 0.019233970246865267,
+    "fit_seconds": 49.117519819000336,
+    "epochs": 8
+  },
+  "trials": [
+    {
+      "trial": 0,
+      "temperature": 0.02,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.001,
+      "val_ap": 0.010981863879938152,
+      "fit_seconds": 16.388669493000634,
+      "epochs": 9
+    },
+    {
+      "trial": 1,
+      "temperature": 0.06971632731638228,
+      "width": [
+        128,
+        64
+      ],
+      "lr": 0.0010506478692413846,
+      "val_ap": 0.007435461096870336,
+      "fit_seconds": 12.72780363000038,
+      "epochs": 7
+    },
+    {
+      "trial": 2,
+      "temperature": 0.040067510522884174,
+      "width": [
+        128,
+        64
+      ],
+      "lr": 0.002468892109571031,
+      "val_ap": 0.0038532987574361557,
+      "fit_seconds": 12.917560813999444,
+      "epochs": 7
+    },
+    {
+      "trial": 3,
+      "temperature": 0.11096485704427753,
+      "width": [
+        128,
+        32
+      ],
+      "lr": 0.0030280451880302334,
+      "val_ap": 0.012404527276239549,
+      "fit_seconds": 18.61095785100133,
+      "epochs": 10
+    },
+    {
+      "trial": 4,
+      "temperature": 0.24767360196327606,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.002618966587298054,
+      "val_ap": 0.022743610720066757,
+      "fit_seconds": 21.426307525000084,
+      "epochs": 12
+    },
+    {
+      "trial": 5,
+      "temperature": 0.13294559157323346,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.00037910853777195665,
+      "val_ap": 0.1375178909437343,
+      "fit_seconds": 19.56267056100114,
+      "epochs": 11
+    },
+    {
+      "trial": 6,
+      "temperature": 0.20012714187629818,
+      "width": [
+        128,
+        32
+      ],
+      "lr": 0.002759627055103622,
+      "val_ap": 0.029005463717287544,
+      "fit_seconds": 22.350059902000794,
+      "epochs": 12
+    },
+    {
+      "trial": 7,
+      "temperature": 0.014499016815443792,
+      "width": [
+        32,
+        16
+      ],
+      "lr": 0.00020219421467389934,
+      "val_ap": 0.003215692551118258,
+      "fit_seconds": 23.24177625000175,
+      "epochs": 12
+    },
+    {
+      "trial": 8,
+      "temperature": 0.03531961301369634,
+      "width": [
+        256,
+        64
+      ],
+      "lr": 0.00026528370437771544,
+      "val_ap": 0.011137126574169584,
+      "fit_seconds": 21.9970159049999,
+      "epochs": 12
+    },
+    {
+      "trial": 9,
+      "temperature": 0.09798595541540062,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.007749330846202125,
+      "val_ap": 0.007347028189722586,
+      "fit_seconds": 22.066154400002233,
+      "epochs": 12
+    },
+    {
+      "trial": 10,
+      "temperature": 0.03591190574065936,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.00046301026724240797,
+      "val_ap": 0.03240173285653289,
+      "fit_seconds": 19.751531380000415,
+      "epochs": 11
+    },
+    {
+      "trial": 11,
+      "temperature": 0.04324927997546923,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.0004831641747819482,
+      "val_ap": 0.019282405731232084,
+      "fit_seconds": 19.551649518000886,
+      "epochs": 11
+    },
+    {
+      "trial": 12,
+      "temperature": 0.14266794328378096,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.000437352871011826,
+      "val_ap": 0.029581587399638135,
+      "fit_seconds": 17.628740955000467,
+      "epochs": 10
+    },
+    {
+      "trial": 13,
+      "temperature": 0.06336725312394871,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.0005594440901312968,
+      "val_ap": 0.02354585459915607,
+      "fit_seconds": 17.923411968001346,
+      "epochs": 10
+    },
+    {
+      "trial": 14,
+      "temperature": 0.020997946230130776,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00015206780533213275,
+      "val_ap": 0.16958232565868706,
+      "fit_seconds": 22.1319734409999,
+      "epochs": 12
+    },
+    {
+      "trial": 15,
+      "temperature": 0.022591902436698886,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00015665326843672248,
+      "val_ap": 0.10248636687463623,
+      "fit_seconds": 21.808363177997308,
+      "epochs": 12
+    },
+    {
+      "trial": 16,
+      "temperature": 0.012340357210166917,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.0002628707368146159,
+      "val_ap": 0.10662127778293781,
+      "fit_seconds": 22.057786928002315,
+      "epochs": 12
+    },
+    {
+      "trial": 17,
+      "temperature": 0.02238451442125285,
+      "width": [
+        32,
+        16
+      ],
+      "lr": 0.00028315031980764475,
+      "val_ap": 0.007576221017371033,
+      "fit_seconds": 22.979875017997074,
+      "epochs": 12
+    },
+    {
+      "trial": 18,
+      "temperature": 0.06941405478801005,
+      "width": [
+        256,
+        64
+      ],
+      "lr": 0.0008427467274473309,
+      "val_ap": 0.003012683697279345,
+      "fit_seconds": 14.785526257999663,
+      "epochs": 8
+    },
+    {
+      "trial": 19,
+      "temperature": 0.16505061837246232,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.000154831856439582,
+      "val_ap": 0.028247646019591503,
+      "fit_seconds": 20.915964457000882,
+      "epochs": 12
+    },
+    {
+      "trial": 20,
+      "temperature": 0.052928893692683734,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00033987659808189263,
+      "val_ap": 0.018418974925395192,
+      "fit_seconds": 15.91760797400002,
+      "epochs": 9
+    },
+    {
+      "trial": 21,
+      "temperature": 0.013132977998288387,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00023945268981887013,
+      "val_ap": 0.04799001265671075,
+      "fit_seconds": 22.128153563000524,
+      "epochs": 12
+    },
+    {
+      "trial": 22,
+      "temperature": 0.012037925783630159,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.0006399918318087472,
+      "val_ap": 0.028361815789716853,
+      "fit_seconds": 16.39229154200075,
+      "epochs": 9
+    },
+    {
+      "trial": 23,
+      "temperature": 0.016108476323140428,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00032360670396767554,
+      "val_ap": 0.06807638925450463,
+      "fit_seconds": 21.765875281999797,
+      "epochs": 12
+    },
+    {
+      "trial": 24,
+      "temperature": 0.02749246867067564,
+      "width": [
+        64,
+        16
+      ],
+      "lr": 0.00016713779426286632,
+      "val_ap": 0.09147019214399262,
+      "fit_seconds": 21.853046041998823,
+      "epochs": 12
+    },
+    {
+      "trial": 25,
+      "temperature": 0.01840510429079256,
+      "width": [
+        256,
+        64
+      ],
+      "lr": 0.00020274802369870995,
+      "val_ap": 0.005998090101375603,
+      "fit_seconds": 15.902371735000088,
+      "epochs": 9
+    },
+    {
+      "trial": 26,
+      "temperature": 0.028190245150770985,
+      "width": [
+        128,
+        64
+      ],
+      "lr": 0.0003366533417603533,
+      "val_ap": 0.09864520885862803,
+      "fit_seconds": 12.233401112001957,
+      "epochs": 7
+    },
+    {
+      "trial": 27,
+      "temperature": 0.09353618875339927,
+      "width": [
+        128,
+        32
+      ],
+      "lr": 0.001453176130779303,
+      "val_ap": 0.00810772175572527,
+      "fit_seconds": 18.305105687999458,
+      "epochs": 10
+    },
+    {
+      "trial": 28,
+      "temperature": 0.016546075368073475,
+      "width": [
+        32,
+        16
+      ],
+      "lr": 0.0007131014278335383,
+      "val_ap": 0.08473683525076783,
+      "fit_seconds": 22.71208143899912,
+      "epochs": 12
+    },
+    {
+      "trial": 29,
+      "temperature": 0.027236383192005147,
+      "width": [
+        64,
+        32
+      ],
+      "lr": 0.00020751452531712496,
+      "val_ap": 0.02648001288545147,
+      "fit_seconds": 22.127827109001373,
+      "epochs": 12
+    }
+  ],
+  "online_history": [
+    {
+      "update": 1,
+      "consumed_rows": 325000,
+      "loss": 0.3818308402468839,
+      "val_ap": 0.055378228183786085,
+      "pseudo_attack_rate": 0.26035464724506846
+    },
+    {
+      "update": 2,
+      "consumed_rows": 433333,
+      "loss": 0.3863082014803202,
+      "val_ap": 0.08109290588775155,
+      "pseudo_attack_rate": 0.33299179382090405
+    },
+    {
+      "update": 3,
+      "consumed_rows": 541666,
+      "loss": 0.38984865098064925,
+      "val_ap": 0.0754705730338071,
+      "pseudo_attack_rate": 0.5336693343671827
+    },
+    {
+      "update": 4,
+      "consumed_rows": 649999,
+      "loss": 0.38788640467435354,
+      "val_ap": 0.06375845948698704,
+      "pseudo_attack_rate": 0.6407650485078416
+    },
+    {
+      "update": 5,
+      "consumed_rows": 758332,
+      "loss": 0.38237258764766496,
+      "val_ap": 0.014240315786478077,
+      "pseudo_attack_rate": 0.6684482106098788
+    },
+    {
+      "update": 6,
+      "consumed_rows": 866665,
+      "loss": 0.378353594554224,
+      "val_ap": 0.011046910511317346,
+      "pseudo_attack_rate": 0.6682174406690482
+    },
+    {
+      "update": 7,
+      "consumed_rows": 974998,
+      "loss": 0.3757726860957122,
+      "val_ap": 0.00747504979972207,
+      "pseudo_attack_rate": 0.671595912602808
+    },
+    {
+      "update": 8,
+      "consumed_rows": 1083338,
+      "loss": 0.3737462584584219,
+      "val_ap": 0.0063911758180223155,
+      "pseudo_attack_rate": 0.6788628392098948
+    }
+  ],
+  "final_fit_seconds": 204.35085380499913,
+  "search_and_training_seconds": 784.512414723009,
+  "hardware": "cuda",
+  "seed": 5009,
+  "train_rows": 1083338,
+  "selected_val_ap": 0.08109290588775155,
+  "selected_stage": "online_2",
+  "adaptation": {
+    "initial": "first chronological 20%, labeled",
+    "online": "remaining training rows, pseudo labels; no true incoming labels",
+    "initial_epochs_max": 35,
+    "online_fraction": 0.1,
+    "flip_fraction": 0.05,
+    "head_fit_cap": 40000,
+    "head_fit": "equal-weight two-Gaussian MLE; bounded variance for stability",
+    "model_selection": "validation AP across initial epochs and online stages",
+    "differences_from_original": [
+      "LSPR24 flow features and chronological split",
+      "train-only preprocessing",
+      "bounded Gaussian fitting and reference subsampling",
+      "log-domain CRC for numerical stability",
+      "validation selection, different training schedule and stream block size",
+      "one seed, not five runs"
+    ]
+  },
+  "initial_class_counts": [
+    206945,
+    9722
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "method": "stratified split within the chronological 60%-80% validation window",
+  "train_test_boundaries_unchanged": true,
+  "test_labels_used_for_split": false,
+  "seed": 5009,
+  "validation_class_counts": {
+    "0": 358181,
+    "1": 1272
+  }
+}

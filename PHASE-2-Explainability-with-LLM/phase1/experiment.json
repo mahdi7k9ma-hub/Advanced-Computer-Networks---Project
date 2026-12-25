@@ -1,0 +1,38 @@
+{
+  "run": "network_flow_phase1_night01",
+  "settings": {
+    "seed": 5009,
+    "max_rows": 2000000,
+    "purge_seconds": 60,
+    "cpu_jobs": 4,
+    "budgets": {
+      "RF": 30,
+      "XGBoost": 50,
+      "MLP": 40,
+      "AOC": 30
+    },
+    "tune_rows": 160000,
+    "tune_val_rows": 90000,
+    "rf_tune_trees": 72,
+    "rf_final_trees": 400,
+    "xgb_rounds": 1400,
+    "mlp_batch": 4096,
+    "mlp_tune_epochs": 22,
+    "mlp_epochs": 65,
+    "patience": 6,
+    "aoc_batch": 256,
+    "aoc_initial_fraction": 0.2,
+    "aoc_initial_epochs": 35,
+    "aoc_screen": 48000,
+    "aoc_screen_epochs": 12,
+    "aoc_online_fraction": 0.1,
+    "aoc_online_epochs": 1,
+    "aoc_flip_fraction": 0.05,
+    "aoc_head_rows": 40000,
+    "pairs": 24,
+    "background": 16,
+    "rank_rows": 1000
+  },
+  "code_sha256": "90ede69e3436f8a77247f7809be5cc51c20eade615d5224272e0fbfcc018156d",
+  "dataset": "https://zenodo.org/records/14900873"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "source_sha256": "189d25aa9d01cefeec1abe7ef32f0dd157e460c5859855c5c73109227f4398e3",
+  "formatted": 4000,
+  "unresolved": 0,
+  "generation": "greedy",
+  "max_new_tokens": 384,
+  "transformers": "4.57.6",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA L4"
+}

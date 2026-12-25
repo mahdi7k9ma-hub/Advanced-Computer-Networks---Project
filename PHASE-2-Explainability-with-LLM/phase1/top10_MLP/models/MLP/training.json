@@ -1,0 +1,714 @@
+{
+  "best": {
+    "params": {
+      "hidden": [
+        512,
+        256,
+        64
+      ],
+      "dropout": 0.23144906544859434,
+      "lr": 0.0010144411337915896,
+      "weighted": false,
+      "decay": 0.0016505082326574404
+    },
+    "val_ap": 0.5546795230524101,
+    "fit_seconds": 2.1760911999995187,
+    "epochs": 14,
+    "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_33_best.pt"
+  },
+  "trials": [
+    {
+      "params": {
+        "hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.15,
+        "lr": 0.001,
+        "weighted": true,
+        "decay": 0.0006581795168173043
+      },
+      "val_ap": 0.5368449131322112,
+      "fit_seconds": 1.3911096069996347,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_0_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128,
+          64
+        ],
+        "dropout": 0.21111501022092158,
+        "lr": 0.00016243825065495083,
+        "weighted": false,
+        "decay": 2.539026600366175e-05
+      },
+      "val_ap": 0.4499753962163832,
+      "fit_seconds": 3.3575898499998402,
+      "epochs": 22,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_1_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.27095966764011836,
+        "lr": 0.001833143414616215,
+        "weighted": false,
+        "decay": 0.0005123103915415875
+      },
+      "val_ap": 0.552510772424402,
+      "fit_seconds": 1.98899698400146,
+      "epochs": 14,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_2_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.34438418175385566,
+        "lr": 0.003959766865005198,
+        "weighted": true,
+        "decay": 0.00010207878649604447
+      },
+      "val_ap": 0.515102978003708,
+      "fit_seconds": 1.0826291959997434,
+      "epochs": 7,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_3_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.03767589203009277,
+        "lr": 0.0007194490913984536,
+        "weighted": false,
+        "decay": 6.864501608708724e-06
+      },
+      "val_ap": 0.5421390325456577,
+      "fit_seconds": 2.642636212000525,
+      "epochs": 19,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_4_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128,
+          64
+        ],
+        "dropout": 0.33692439686868936,
+        "lr": 0.0004632149912362726,
+        "weighted": true,
+        "decay": 1.8956122817185983e-06
+      },
+      "val_ap": 0.5148447634406337,
+      "fit_seconds": 1.6489453299996057,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_5_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256
+        ],
+        "dropout": 0.1952041205151669,
+        "lr": 0.001795561347982262,
+        "weighted": false,
+        "decay": 9.768331032343173e-05
+      },
+      "val_ap": 0.45514080927938144,
+      "fit_seconds": 1.257735933999811,
+      "epochs": 9,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_6_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.3803650865547219,
+        "lr": 0.00021733678039874573,
+        "weighted": false,
+        "decay": 0.0012889184920059542
+      },
+      "val_ap": 0.5483497764799405,
+      "fit_seconds": 3.389089348000198,
+      "epochs": 22,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_7_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.03870367412401257,
+        "lr": 0.002996415606337738,
+        "weighted": false,
+        "decay": 0.003218614337056975
+      },
+      "val_ap": 0.5508764763696097,
+      "fit_seconds": 1.3826330560004862,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_8_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.2761320220273156,
+        "lr": 0.00033762555527849244,
+        "weighted": false,
+        "decay": 0.00039948018997894313
+      },
+      "val_ap": 0.5403491428328849,
+      "fit_seconds": 3.037401730000056,
+      "epochs": 22,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_9_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.11584888089734752,
+        "lr": 0.0014936656411532632,
+        "weighted": true,
+        "decay": 1.4304277231640364e-06
+      },
+      "val_ap": 0.5360228169678679,
+      "fit_seconds": 1.3762199589996271,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_10_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.04041784579332729,
+        "lr": 0.003701269145302008,
+        "weighted": false,
+        "decay": 0.0038059975446195667
+      },
+      "val_ap": 0.5327539144390563,
+      "fit_seconds": 1.255482034999659,
+      "epochs": 9,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_11_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.2611201806777575,
+        "lr": 0.002216648890081379,
+        "weighted": false,
+        "decay": 0.004898371663605012
+      },
+      "val_ap": 0.5508609937434263,
+      "fit_seconds": 2.6145855999998275,
+      "epochs": 19,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_12_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          64
+        ],
+        "dropout": 0.10465804515994058,
+        "lr": 0.0026030061447607777,
+        "weighted": false,
+        "decay": 0.00020958100941040092
+      },
+      "val_ap": 0.5525012228841377,
+      "fit_seconds": 2.227928091000649,
+      "epochs": 16,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_13_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.10228532548733259,
+        "lr": 0.0011798277728082365,
+        "weighted": false,
+        "decay": 0.00015797831433833666
+      },
+      "val_ap": 0.5528642053323262,
+      "fit_seconds": 1.5201697149996107,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_14_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.25745616781897934,
+        "lr": 0.0010957031129336498,
+        "weighted": false,
+        "decay": 2.113547096223904e-05
+      },
+      "val_ap": 0.5459064336206534,
+      "fit_seconds": 2.5972996879995662,
+      "epochs": 17,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_15_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.18796256174909748,
+        "lr": 0.0007127852323484773,
+        "weighted": false,
+        "decay": 5.2781396113465876e-05
+      },
+      "val_ap": 0.552050410714634,
+      "fit_seconds": 2.15243959999907,
+      "epochs": 14,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_16_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256
+        ],
+        "dropout": 0.09182449702055714,
+        "lr": 0.0013654043689070197,
+        "weighted": false,
+        "decay": 0.0012344842719195297
+      },
+      "val_ap": 0.4778005298632542,
+      "fit_seconds": 1.5363867519999985,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_17_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.2991523946379658,
+        "lr": 0.0007586390763454572,
+        "weighted": true,
+        "decay": 0.0003346684496176537
+      },
+      "val_ap": 0.5448221230701794,
+      "fit_seconds": 3.334506365001289,
+      "epochs": 22,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_18_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.39309920883959504,
+        "lr": 0.0004455317254045251,
+        "weighted": false,
+        "decay": 0.0001278470646441091
+      },
+      "val_ap": 0.494231421990632,
+      "fit_seconds": 1.6805535589996907,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_19_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.22662377584374213,
+        "lr": 0.00203137643058463,
+        "weighted": false,
+        "decay": 0.0007803715084543583
+      },
+      "val_ap": 0.55272381722202,
+      "fit_seconds": 1.712936357000217,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_20_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.22552054126638976,
+        "lr": 0.0017739117648400457,
+        "weighted": false,
+        "decay": 0.0009582655219969943
+      },
+      "val_ap": 0.456773933895585,
+      "fit_seconds": 1.3961355949995777,
+      "epochs": 9,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_21_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.1642052021837953,
+        "lr": 0.002099471450281205,
+        "weighted": false,
+        "decay": 0.0004613268555873709
+      },
+      "val_ap": 0.514905568345043,
+      "fit_seconds": 1.2253581299996767,
+      "epochs": 8,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_22_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.3086613055356026,
+        "lr": 0.001165969959892587,
+        "weighted": false,
+        "decay": 0.0018540680667577547
+      },
+      "val_ap": 0.5527319959447097,
+      "fit_seconds": 1.9862193420003678,
+      "epochs": 13,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_23_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.314346765705699,
+        "lr": 0.0010779147519464018,
+        "weighted": false,
+        "decay": 0.0024670042809359864
+      },
+      "val_ap": 0.552850346591896,
+      "fit_seconds": 1.970465542999591,
+      "epochs": 13,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_24_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.31255607142152547,
+        "lr": 0.00094925335232269,
+        "weighted": false,
+        "decay": 0.0018374769519529266
+      },
+      "val_ap": 0.5527027804027091,
+      "fit_seconds": 2.4494257609999295,
+      "epochs": 16,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_25_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.346519129250115,
+        "lr": 0.0012556879030919661,
+        "weighted": true,
+        "decay": 0.0024494279743461217
+      },
+      "val_ap": 0.5278125649328287,
+      "fit_seconds": 1.6739618720007456,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_26_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.3680016022897501,
+        "lr": 0.0008205714365804858,
+        "weighted": false,
+        "decay": 0.00020534900914184357
+      },
+      "val_ap": 0.5520353680704178,
+      "fit_seconds": 2.416722015000687,
+      "epochs": 16,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_27_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.3055483937224455,
+        "lr": 0.0005100931132619826,
+        "weighted": false,
+        "decay": 0.00201964267350742
+      },
+      "val_ap": 0.5525284814484785,
+      "fit_seconds": 2.889718936999543,
+      "epochs": 19,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_28_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.13284185858492498,
+        "lr": 0.000613048714014499,
+        "weighted": true,
+        "decay": 1.1072188873826467e-05
+      },
+      "val_ap": 0.5368598212428698,
+      "fit_seconds": 1.8169318030004433,
+      "epochs": 13,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_29_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128,
+          64
+        ],
+        "dropout": 0.07028087118310086,
+        "lr": 0.000992902281515098,
+        "weighted": false,
+        "decay": 4.639262448385672e-05
+      },
+      "val_ap": 0.5516953234234602,
+      "fit_seconds": 2.1440031160000217,
+      "epochs": 14,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_30_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.24627893049186966,
+        "lr": 0.0011709676370412322,
+        "weighted": false,
+        "decay": 0.0009135804202752367
+      },
+      "val_ap": 0.550990862278477,
+      "fit_seconds": 1.5308740850005051,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_31_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.15098946234327812,
+        "lr": 0.0014247586846512813,
+        "weighted": false,
+        "decay": 0.0007907118590744609
+      },
+      "val_ap": 0.5258998268474352,
+      "fit_seconds": 1.381400723000752,
+      "epochs": 9,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_32_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.23144906544859434,
+        "lr": 0.0010144411337915896,
+        "weighted": false,
+        "decay": 0.0016505082326574404
+      },
+      "val_ap": 0.5546795230524101,
+      "fit_seconds": 2.1760911999995187,
+      "epochs": 14,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_33_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256
+        ],
+        "dropout": 0.2876610429733467,
+        "lr": 0.0009013057589051906,
+        "weighted": false,
+        "decay": 0.001892064046876058
+      },
+      "val_ap": 0.4770769760603119,
+      "fit_seconds": 1.9751563910008372,
+      "epochs": 14,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_34_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.325555108179785,
+        "lr": 0.0015494427606343613,
+        "weighted": false,
+        "decay": 0.00022826330995183124
+      },
+      "val_ap": 0.5376886210857756,
+      "fit_seconds": 1.6663896190007108,
+      "epochs": 11,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_35_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.35904514166335877,
+        "lr": 0.0006237353059751913,
+        "weighted": false,
+        "decay": 0.0048256839749770625
+      },
+      "val_ap": 0.5525972325684974,
+      "fit_seconds": 2.7393091060002916,
+      "epochs": 18,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_36_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128,
+          64
+        ],
+        "dropout": 0.17710695659577386,
+        "lr": 0.0011247895409086325,
+        "weighted": true,
+        "decay": 0.0005764735450831674
+      },
+      "val_ap": 0.535449935630773,
+      "fit_seconds": 1.5113992770011464,
+      "epochs": 10,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_37_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.2154904039674575,
+        "lr": 0.0006077952839587628,
+        "weighted": false,
+        "decay": 0.001355360065541983
+      },
+      "val_ap": 0.5296172983239485,
+      "fit_seconds": 3.020562596000218,
+      "epochs": 22,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_38_best.pt"
+    },
+    {
+      "params": {
+        "hidden": [
+          512,
+          256,
+          64
+        ],
+        "dropout": 0.3173266267522077,
+        "lr": 0.0008454172384571398,
+        "weighted": false,
+        "decay": 5.646196733081848e-06
+      },
+      "val_ap": 0.5476646635232241,
+      "fit_seconds": 1.9880423029999292,
+      "epochs": 13,
+      "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/trial_39_best.pt"
+    }
+  ],
+  "final": {
+    "params": {
+      "hidden": [
+        512,
+        256,
+        64
+      ],
+      "dropout": 0.23144906544859434,
+      "lr": 0.0010144411337915896,
+      "weighted": false,
+      "decay": 0.0016505082326574404
+    },
+    "val_ap": 0.6644994526087448,
+    "fit_seconds": 31.23514340199972,
+    "epochs": 35,
+    "best_path": "/content/drive/MyDrive/LSPR24_IDS_Project/runs/network_flow_phase1_night01/top10_MLP/models/MLP/final_best.pt"
+  },
+  "final_fit_seconds": 31.23514340199972,
+  "search_and_training_seconds": 112.38058578400478,
+  "hardware": "cuda",
+  "seed": 5009,
+  "train_rows": 1083338,
+  "hidden_widths": [
+    512,
+    256,
+    64
+  ]
+}

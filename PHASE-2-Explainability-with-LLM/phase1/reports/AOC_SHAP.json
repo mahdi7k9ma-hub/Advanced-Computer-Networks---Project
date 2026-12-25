@@ -1,0 +1,29 @@
+{
+  "method": "Paired permutation / signed Gaussian density difference",
+  "seconds_in_blocks": 91.91100848599899,
+  "max_abs_residual": 4.4941828036826337e-13,
+  "indices": [
+    59,
+    75,
+    76,
+    62,
+    60,
+    24,
+    40,
+    51,
+    28,
+    20
+  ],
+  "features": [
+    "FWD Init Win Bytes",
+    "Protocol_6",
+    "Protocol_17",
+    "Fwd Seg Size Min",
+    "Bwd Init Win Bytes",
+    "Fwd IAT Std",
+    "Packet Length Variance",
+    "Bwd Segment Size Avg",
+    "Bwd IAT Mean",
+    "Flow IAT Stddev"
+  ]
+}

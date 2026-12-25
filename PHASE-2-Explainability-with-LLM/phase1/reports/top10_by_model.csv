@@ -1,0 +1,11 @@
+rank,XGBoost,MLP,RF,AOC
+1,DstPort,FWD Init Win Bytes,DstPort,FWD Init Win Bytes
+2,RST Flag Cnt,DstPort,Fwd Header Length,Protocol_6
+3,FWD Init Win Bytes,Fwd Seg Size Min,FWD Init Win Bytes,Protocol_17
+4,Fwd Seg Size Min,Protocol_17,Tot Bwd Pkts,Fwd Seg Size Min
+5,Tot Fwd Pkts,Packet Length Variance,Bwd Header Length,Bwd Init Win Bytes
+6,Fwd Header Length,Bwd Init Win Bytes,Packet Length Mean,Fwd IAT Std
+7,Flow IAT Min,Bwd Packet Length Min,Protocol_6,Packet Length Variance
+8,SYN Flag Cnt,Bwd Segment Size Avg,SYN Flag Cnt,Bwd Segment Size Avg
+9,Bwd Bytes/Bulk Avg,Packet Length Std,Bwd Init Win Bytes,Bwd IAT Mean
+10,SrcPort,Bwd Bytes/Bulk Avg,Bwd Bulk Rate Avg,Flow IAT Stddev
